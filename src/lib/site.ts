@@ -127,7 +127,7 @@ export const PACKAGES = [
     turnaround: "2-3 business days",
     includes: [
       "Directed session, studio or on location",
-      "15-20 edited photos",
+      "Edited photos, count confirmed when you book",
       "Print-ready files",
     ],
   },
@@ -193,11 +193,11 @@ export const BOOKING_OPTIONS = [
     id: "portraits",
     name: "Portraits",
     price: "From $50",
-    blurb: "A full directed session, in the studio or on location. Clean and classic, or as far from it as you like.",
+    blurb: "A full directed session, in the studio or on location. Clean and classic, or as far from it as you like. Paid in full when you book (non-refundable).",
     examples: ["PHOTO_35", "PHOTO_34", "PHOTO_22"],
     square: true,
     squareServiceId: "TWKVMMFREDXEQ44HQ4CBPLHU",
-    deposit: true,
+    deposit: false,
     formType: "portraits",
   },
   {

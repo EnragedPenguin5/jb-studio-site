@@ -151,7 +151,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     faqs: [
       {
         q: "How much does a portrait session cost?",
-        a: "Portrait sessions start at $50. A typical session includes around 15-20 edited, print-ready photos, and we'll confirm your quote once we know what you're after.",
+        a: "Portrait sessions start at $50, paid in full when you book. Every session includes edited, print-ready photos, and we'll confirm your photo count and final quote once we know what you're after.",
       },
       {
         q: "Do you do headshots?",
