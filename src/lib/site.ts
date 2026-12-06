@@ -123,8 +123,8 @@ export const PACKAGES = [
   {
     id: "portraits",
     name: "Portraits",
-    startingPrice: "$200",
-    turnaround: "7-10 business days",
+    startingPrice: "$50",
+    turnaround: "2-3 business days",
     includes: [
       "Directed session, studio or on location",
       "15-20 edited photos",
@@ -134,8 +134,8 @@ export const PACKAGES = [
   {
     id: "family",
     name: "Family",
-    startingPrice: "$250",
-    turnaround: "10-14 business days",
+    startingPrice: "$100",
+    turnaround: "2-3 business days",
     includes: [
       "Groups, couples, or maternity on location",
       "20-25 edited photos",
@@ -145,7 +145,7 @@ export const PACKAGES = [
   {
     id: "nightlife",
     name: "Nightlife",
-    startingPrice: "$275",
+    startingPrice: "$200",
     turnaround: "Sneak peek in 24-48 hrs, full gallery in 3-5 business days",
     includes: [
       "Coverage of the night: candid and portraits",
@@ -192,7 +192,7 @@ export const BOOKING_OPTIONS = [
   {
     id: "portraits",
     name: "Portraits",
-    price: "From $200",
+    price: "From $50",
     blurb: "A full directed session, in the studio or on location. Clean and classic, or as far from it as you like.",
     examples: ["PHOTO_35", "PHOTO_34", "PHOTO_22"],
     square: true,
@@ -203,7 +203,7 @@ export const BOOKING_OPTIONS = [
   {
     id: "family",
     name: "Family",
-    price: "From $250",
+    price: "From $100",
     blurb: "Groups, couples, kids and pets. Relaxed enough that everyone still looks like themselves.",
     examples: ["PHOTO_05", "PHOTO_17", "PHOTO_12"],
     square: true,
@@ -214,7 +214,7 @@ export const BOOKING_OPTIONS = [
   {
     id: "maternity",
     name: "Maternity",
-    price: "From $250",
+    price: "From $100",
     blurb: "Calm, unhurried sessions in the studio or outdoors. Partners, kids and pets welcome.",
     examples: ["PHOTO_07", "PHOTO_21", "PHOTO_18"],
     square: true,
@@ -236,7 +236,7 @@ export const BOOKING_OPTIONS = [
   {
     id: "nightlife",
     name: "Nightlife and events",
-    price: "From $275",
+    price: "From $200",
     blurb: "Club nights, DJ sets, parties and events. Tell us the date and venue and we'll confirm.",
     examples: ["PHOTO_08", "PHOTO_01", "PHOTO_14"],
     square: false,

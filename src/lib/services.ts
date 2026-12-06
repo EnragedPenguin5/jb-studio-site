@@ -30,7 +30,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     label: "Maternity",
     title: "Maternity Photographer in Saskatoon | Jet Black Studio",
     description:
-      "Relaxed maternity photography in Saskatoon, in studio or on location. Sessions from $250.",
+      "Relaxed maternity photography in Saskatoon, in studio or on location. Sessions from $100.",
     h1: "Maternity photographer in Saskatoon",
     intro: [
       "Maternity photos are one of those things you'll be really glad you have. We keep the session calm and easy: a little direction here and there, lots of time to settle in, and no awkward posing marathon.",
@@ -61,11 +61,11 @@ export const SERVICE_PAGES: ServicePageContent[] = [
       },
       {
         q: "How much does a maternity session cost?",
-        a: "Maternity sessions start at $250. A typical session includes around 20-25 edited, print-ready photos, and we'll confirm your exact quote when we book, based on location, timing and what you'd like.",
+        a: "Maternity sessions start at $100. A typical session includes around 20-25 edited, print-ready photos, and we'll confirm your exact quote when we book, based on location, timing and what you'd like.",
       },
       {
         q: "How long until I get my photos?",
-        a: "Typical turnaround is 10-14 business days. Photos are delivered in a private online gallery you can download from and share.",
+        a: "Typical turnaround is 2-3 business days. Photos are delivered in a private online gallery you can download from and share.",
       },
       {
         q: "Can my partner and kids be in the photos?",
@@ -78,7 +78,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     label: "Family",
     title: "Family Photographer in Saskatoon | Jet Black Studio",
     description:
-      "Natural, relaxed family photos in Saskatoon. On location or in studio, from $250.",
+      "Natural, relaxed family photos in Saskatoon. On location or in studio, from $100.",
     h1: "Family photographer in Saskatoon",
     intro: [
       "What we love most is catching a real moment between people, not a stiff pose. Family sessions are relaxed: we'll guide you a bit, but mostly we want everyone to feel normal so the good stuff happens on its own.",
@@ -104,7 +104,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     faqs: [
       {
         q: "How much do family photos cost?",
-        a: "Family sessions start at $250. A typical session includes around 20-25 edited, print-ready photos. Bigger groups or longer sessions get quoted when we book.",
+        a: "Family sessions start at $100. A typical session includes around 20-25 edited, print-ready photos. Bigger groups or longer sessions get quoted when we book.",
       },
       {
         q: "Where do family sessions take place?",
@@ -112,7 +112,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
       },
       {
         q: "How long until we get our photos?",
-        a: "Typical turnaround is 10-14 business days, delivered in a private online gallery.",
+        a: "Typical turnaround is 2-3 business days, delivered in a private online gallery.",
       },
       {
         q: "What if my kids won't cooperate?",
@@ -125,7 +125,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     label: "Portrait",
     title: "Portrait & Headshot Photographer in Saskatoon | Jet Black Studio",
     description:
-      "Portrait and headshot photography in Saskatoon, in studio or on location. Sessions from $200.",
+      "Portrait and headshot photography in Saskatoon, in studio or on location. Sessions from $50.",
     h1: "Portrait photographer in Saskatoon",
     intro: [
       "Portraits for you: personal photos, model and creative work, or a headshot for work, dating or socials. We direct as much or as little as you want.",
@@ -151,7 +151,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     faqs: [
       {
         q: "How much does a portrait session cost?",
-        a: "Portrait sessions start at $200. A typical session includes around 15-20 edited, print-ready photos, and we'll confirm your quote once we know what you're after.",
+        a: "Portrait sessions start at $50. A typical session includes around 15-20 edited, print-ready photos, and we'll confirm your quote once we know what you're after.",
       },
       {
         q: "Do you do headshots?",
@@ -159,7 +159,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
       },
       {
         q: "How long until I get my photos?",
-        a: "Typical turnaround is 7-10 business days, delivered in a private online gallery.",
+        a: "Typical turnaround is 2-3 business days, delivered in a private online gallery.",
       },
       {
         q: "I'm awkward in front of the camera. Is that a problem?",
@@ -172,7 +172,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     label: "Nightlife",
     title: "Nightlife & Event Photographer in Saskatoon | Jet Black Studio",
     description:
-      "Nightclub, party and event photography in Saskatoon. Coverage from $275, sneak peeks in 24-48 hours.",
+      "Nightclub, party and event photography in Saskatoon. Coverage from $200, sneak peeks in 24-48 hours.",
     h1: "Nightlife & event photographer in Saskatoon",
     intro: [
       "Club nights, DJ sets, parties and events. We shoot the energy of the room: the crowd, the performers, and the candid moments in between.",
@@ -192,7 +192,7 @@ export const SERVICE_PAGES: ServicePageContent[] = [
     faqs: [
       {
         q: "How much does nightlife or event coverage cost?",
-        a: "Nightlife coverage starts at $275, usually with around 50-70 edited photos of the night. Final pricing depends on the event length and venue, and we'll quote it when we book.",
+        a: "Nightlife coverage starts at $200, usually with around 50-70 edited photos of the night. Final pricing depends on the event length and venue, and we'll quote it when we book.",
       },
       {
         q: "How fast do we get photos?",

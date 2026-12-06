@@ -9,7 +9,7 @@ export const Route = createFileRoute("/services")({
   head: () =>
     pageHead(
       `Services - ${SITE.name}`,
-      "Jet Black Studio pricing: portraits from $200, family sessions from $250, nightlife coverage from $275, plus by-donation sessions and hosted studio time in Riversdale, Saskatoon.",
+      "Jet Black Studio pricing: portraits from $50, family sessions from $100, nightlife coverage from $200, plus by-donation sessions and hosted studio time in Riversdale, Saskatoon.",
       "/services",
     ),
   component: Services,
