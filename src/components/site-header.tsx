@@ -2,7 +2,8 @@ import { useEffect, useState } from "react";
 import { Link } from "@tanstack/react-router";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { NAV, SITE } from "@/lib/site";
+import { BOOKING_URL, NAV, SITE } from "@/lib/site";
+import { trackEvent } from "@/components/analytics";
 import { cn } from "@/lib/utils";
 
 export function SiteHeader() {
@@ -60,9 +61,15 @@ export function SiteHeader() {
 
         <div className="flex items-center gap-1">
           <Button asChild size="default">
-            <Link to="/contact" onClick={() => setOpen(false)}>
+            <a
+              href={BOOKING_URL}
+              onClick={() => {
+                setOpen(false);
+                trackEvent("book_click", { source: "header" });
+              }}
+            >
               Book a shoot
-            </Link>
+            </a>
           </Button>
           <button
             type="button"

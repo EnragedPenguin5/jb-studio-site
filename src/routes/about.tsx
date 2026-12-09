@@ -2,7 +2,8 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { PhotoImage } from "@/components/photo-image";
 import { Button } from "@/components/ui/button";
 import { ABOUT_PHOTO } from "@/lib/photos";
-import { JOLIE_BETE, pageHead, SITE, STUDIO_KIT } from "@/lib/site";
+import { BOOKING_URL, JOLIE_BETE, pageHead, SITE, STUDIO_KIT } from "@/lib/site";
+import { trackEvent } from "@/components/analytics";
 
 export const Route = createFileRoute("/about")({
   head: () =>
@@ -92,7 +93,9 @@ function About() {
 
           <div className="mt-6 flex flex-wrap items-center gap-6">
             <Button asChild>
-              <Link to="/contact">Book a shoot</Link>
+              <a href={BOOKING_URL} onClick={() => trackEvent("book_click", { source: "about" })}>
+              Book a shoot
+            </a>
             </Button>
             <Link to="/work" className="text-sm text-fg underline underline-offset-4">
               See the work

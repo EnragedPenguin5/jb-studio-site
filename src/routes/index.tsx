@@ -5,7 +5,8 @@ import { PhotoImage } from "@/components/photo-image";
 import { PromoSection } from "@/components/promo-section";
 import { Button } from "@/components/ui/button";
 import { FEATURED, HERO, RANGE } from "@/lib/photos";
-import { HERO_COPY, JOLIE_BETE, pageHead, RANGE_COPY, SITE } from "@/lib/site";
+import { BOOKING_URL, HERO_COPY, JOLIE_BETE, pageHead, RANGE_COPY, SITE } from "@/lib/site";
+import { trackEvent } from "@/components/analytics";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -58,7 +59,9 @@ function Home() {
           <p className="mt-5 max-w-md text-base leading-relaxed text-fg/85">{HERO_COPY.sub}</p>
           <div className="mt-7 flex flex-wrap items-center gap-x-6 gap-y-4">
             <Button asChild size="lg">
-              <Link to="/contact">Book a shoot</Link>
+              <a href={BOOKING_URL} onClick={() => trackEvent("book_click", { source: "home" })}>
+              Book a shoot
+            </a>
             </Button>
             <Link to="/work" className={quietLink.replace("text-muted", "text-fg")}>
               See the work
@@ -120,7 +123,9 @@ function Home() {
         </ol>
         <div className="mt-12 flex flex-wrap items-center gap-6">
           <Button asChild>
-            <Link to="/contact">Book a shoot</Link>
+            <a href={BOOKING_URL} onClick={() => trackEvent("book_click", { source: "home" })}>
+              Book a shoot
+            </a>
           </Button>
           <Link to="/services" className={quietLink}>
             Services and pricing

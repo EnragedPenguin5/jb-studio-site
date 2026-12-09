@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
-import { NAV, SERVICE_LINKS, SITE } from "@/lib/site";
+import { BOOKING_URL, NAV, SERVICE_LINKS, SITE } from "@/lib/site";
+import { trackEvent } from "@/components/analytics";
 
 export function SiteFooter() {
   return (
@@ -40,12 +41,13 @@ export function SiteFooter() {
             >
               Find the studio
             </Link>
-            <Link
-              to="/contact"
+            <a
+              href={BOOKING_URL}
+              onClick={() => trackEvent("book_click", { source: "footer" })}
               className="text-muted transition-[color] duration-[var(--motion-quick)] ease-[var(--ease-out)] hover:text-fg"
             >
               Book a shoot
-            </Link>
+            </a>
           </nav>
           <nav
             className="mt-3 flex flex-wrap gap-x-5 gap-y-2 text-sm"
