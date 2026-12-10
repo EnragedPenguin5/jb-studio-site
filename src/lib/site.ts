@@ -179,17 +179,6 @@ export const DEPOSIT_NOTE =
 
 export const BOOKING_OPTIONS = [
   {
-    id: "headshot-sprint",
-    name: "Headshot Sprint",
-    price: "$49 + PST",
-    blurb: "Twenty minutes in the studio, three edited photos. In, out, and looking sharp.",
-    examples: ["PHOTO_25", "PHOTO_26", "PHOTO_38"],
-    square: true,
-    squareServiceId: "3KU3K5VE4G3ODBAV3GKQS5QG",
-    deposit: false,
-    formType: "portraits",
-  },
-  {
     id: "portraits",
     name: "Portraits",
     price: "From $50",
@@ -271,25 +260,7 @@ export interface Promo {
  * Current promos shown on the homepage. Add, edit or remove entries here;
  * an empty list hides the section entirely.
  */
-export const PROMOS: readonly Promo[] = [
-  {
-    id: "headshot-sprint",
-    label: "Now booking",
-    title: "Headshot Sprint",
-    blurb:
-      "A quick headshot session in the studio. Come on down to Studio B, in the basement of The Two Twenty.",
-    price: "$49 + PST",
-    details: ["3 edited photos", "20-minute session", "Book online, pay at the studio"],
-    cta: "Book your slot",
-    bookingUrl: squareServiceUrl("3KU3K5VE4G3ODBAV3GKQS5QG"),
-    poster: {
-      src: "/photos/headshot-sprint-poster.png",
-      alt: "Headshot Sprint poster: $49 plus PST for 3 edited photos in a 20-minute session at Studio B, in the basement of The Two Twenty, Saskatoon.",
-      width: 1224,
-      height: 1584,
-    },
-  },
-];
+export const PROMOS: readonly Promo[] = [];
 
 export function pageHead(title: string, description: string, path = "/") {
   return {
